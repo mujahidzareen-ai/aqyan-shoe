@@ -1,0 +1,25 @@
+<section class="subhero checkout-hero"><div class="shell subhero-inner"><p class="eyebrow">AQYAN SHOE</p><h1>Checkout.</h1><p>Review your pairs and send a pickup request to the store.</p></div></section>
+<section class="shell checkout-layout section-space" id="checkout-layout" aria-label="Checkout">
+  <form id="checkout-form" class="panel form-grid" aria-labelledby="checkout-details" hidden>
+    <h2 id="checkout-details">Contact details</h2>
+    <label for="order-name">Full name</label><input id="order-name" name="name" autocomplete="name" required minlength="2" maxlength="80">
+    <label for="order-phone">Phone number</label><input id="order-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required minlength="7" maxlength="25">
+    <label for="order-email">Email address <span>(optional)</span></label><input id="order-email" type="email" name="email" autocomplete="email" maxlength="160">
+    <h2 class="checkout-method-title">Fulfilment and payment</h2>
+    <label class="method"><input type="radio" name="fulfilment" value="pickup" checked><span><strong>Store pickup</strong><small>Kotli, Azad Kashmir</small></span></label>
+    <label id="delivery-method" class="method" hidden><input type="radio" name="fulfilment" value="delivery"><span><strong>Delivery</strong><small>Cash on delivery · Store confirms eligibility and fee</small></span></label>
+    <div class="checkout-address form-grid" hidden>
+      <label for="order-city">City or area</label><input id="order-city" name="city" autocomplete="address-level2" maxlength="100">
+      <label for="order-address">Delivery address</label><textarea id="order-address" name="address" autocomplete="street-address" rows="3" maxlength="220"></textarea>
+    </div>
+    <label id="online-method" class="method"><input type="radio" name="payment" value="online" disabled><span><strong>Online payment</strong><small id="online-description">Coming soon</small></span></label>
+    <label class="method"><input type="radio" name="payment" value="in-person" checked><span><strong id="offline-description">Pay at pickup</strong><small>The store confirms your request first.</small></span></label>
+    <label for="order-note">Note for the store <span>(optional)</span></label><textarea id="order-note" name="note" rows="3" maxlength="220" placeholder="A pickup time or anything the store should know"></textarea>
+    <div class="form-trap" aria-hidden="true"><label for="order-site">Website</label><input id="order-site" name="website" tabindex="-1" autocomplete="off"></div>
+    <p class="form-note" id="checkout-note">Availability and pricing will be confirmed by the store.</p>
+    <button class="button dark" type="submit">Submit request</button>
+    <p class="form-status" id="checkout-status" role="status" hidden></p>
+  </form>
+  <aside id="order-summary" class="panel order-summary" aria-labelledby="summary-title"><h2 id="summary-title">Order summary</h2><div id="order-lines"></div></aside>
+  <div id="order-confirmation" class="panel order-confirmation" hidden tabindex="-1"></div>
+</section>
